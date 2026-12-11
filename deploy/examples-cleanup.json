@@ -1,0 +1,22 @@
+{
+  "applied_at": "2026-12-11T21:33:36.566542+00:00",
+  "volume": "prompt-library_library",
+  "applied": true,
+  "backup": "/app/data/library.sqlite.before-remove-examples-1797024816403.sqlite",
+  "removed": {
+    "tasks": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "prompts": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  }
+}

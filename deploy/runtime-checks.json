@@ -1,9 +1,15 @@
 {
   "node_version": "v24.24.0",
-  "image_id": "sha256:691c9d40e2c43a80b983eb4a36bca5a57acdf92c84a40cc01784cb0199db4f51",
+  "image_id": "sha256:342ceeeab9712cd32e60477b1721f2972b2a3e65252de7fe1dc01eaf82be938a",
   "library_sha256_after_restart": "f47d12a5834eb3913759a8059aff0805de0de124e1c8fbeb2e156889bcc8b1c4",
   "restart_persistence": "passed",
   "host_port_bindings": {},
   "proxy_net": "connected",
-  "caddy_change": "only expected vhost added"
+  "caddy_change": "only expected vhost added",
+  "default_new_database": "empty; examples only with explicit SEED_EXAMPLES=1",
+  "library_sha256_after_cleanup": "43ecb45b5a0ac1e49316b60f8fea588147eecff0393f03796393519b921aa258",
+  "counts_after_cleanup": {
+    "tasks": 0,
+    "prompts": 0
+  }
 }
