@@ -1,0 +1,7 @@
+{
+  "name": "prompt-library",
+  "private": true,
+  "version": "1.0.0",
+  "engines": { "node": ">=24" },
+  "scripts": { "start": "node server.mjs", "test": "node --test" }
+}

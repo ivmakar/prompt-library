@@ -1,0 +1,32 @@
+name: prompt-library
+services:
+  app:
+    build:
+      context: /opt/prompt-library
+      dockerfile: Dockerfile
+    healthcheck:
+      test:
+        - CMD
+        - node
+        - -e
+        - fetch('http://127.0.0.1:8080/api/library').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))
+      timeout: 5s
+      interval: 30s
+      retries: 3
+    networks:
+      proxy_net:
+        aliases:
+          - prompt-library-app
+    restart: unless-stopped
+    volumes:
+      - type: volume
+        source: library
+        target: /app/data
+        volume: {}
+networks:
+  proxy_net:
+    name: proxy_net
+    external: true
+volumes:
+  library:
+    name: prompt-library_library

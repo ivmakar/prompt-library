@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#292837">
+  <title>Промптотека — библиотека промптов</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <aside>
+    <div class="brand"><i class="brand-mark" aria-hidden="true">❯</i>Промптотека</div>
+    <div class="nav-head"><h2>Задачи</h2><button class="square" id="new-task" title="Добавить задачу" aria-label="Добавить задачу">+</button></div>
+    <nav id="tasks" aria-label="Задачи"></nav>
+  </aside>
+  <main>
+    <header class="crumb"><span class="books" aria-hidden="true">▥</span> Библиотека <span class="slash">/</span> <b id="crumb-task">Задачи</b></header>
+    <div class="workspace">
+      <section class="banner">
+        <div class="banner-copy"><span class="eyebrow">Библиотека промптов</span>
+          <h1 id="page-title">Загрузка…</h1>
+          <button id="edit-task" class="quiet" hidden>Изменить задачу <span aria-hidden="true">↗</span></button>
+        </div>
+        <div class="art" aria-hidden="true"><div class="sheet back"></div><div class="sheet mid"></div><div class="sheet front"><strong>❯_</strong><i></i><i></i><i></i></div></div>
+      </section>
+      <section class="list" aria-labelledby="list-title">
+        <div class="list-head"><h2 id="list-title">Промпты <span id="count">0</span></h2>
+          <button class="primary" id="new-prompt" disabled><b aria-hidden="true">+</b> Новый промпт</button></div>
+        <label class="search"><i aria-hidden="true"></i><input id="query" type="search" placeholder="Поиск по задаче" aria-label="Поиск промптов по задаче"></label>
+        <div id="cards" aria-live="polite"></div>
+      </section>
+    </div>
+  </main>
+  <dialog id="editor" aria-labelledby="dialog-title">
+    <form id="form"><div class="dialog-head"><h2 id="dialog-title"></h2><button type="button" class="square" id="close" aria-label="Закрыть">×</button></div>
+      <label>Название<input name="title" required></label>
+      <div id="prompt-fields"><label>Описание<textarea name="description" rows="2" maxlength="600"></textarea></label>
+        <label>Текст промпта<textarea name="body" rows="8" maxlength="60000"></textarea></label></div>
+      <p class="error" id="error" role="alert"></p>
+      <footer><button type="button" class="delete" id="delete">Удалить</button><button type="button" id="cancel">Отмена</button><button class="primary">Сохранить</button></footer>
+    </form>
+  </dialog>
+  <div id="toast" role="status" hidden></div>
+</body>
+</html>

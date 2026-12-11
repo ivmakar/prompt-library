@@ -1,0 +1,10 @@
+{
+  "checked_at": "2026-12-11T21:29:21.912Z",
+  "status": "passed",
+  "results": [
+    "local: create/edit task and prompt, exact multiline clipboard, reload persistence, mobile 390/320 and dialogs passed",
+    "public: anonymous API is protected",
+    "public: create/edit task and prompt, exact multiline clipboard, reload persistence, mobile 390/320 and dialogs passed"
+  ],
+  "errors": []
+}

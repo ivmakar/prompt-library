@@ -1,0 +1,6 @@
+prompts.ivmak.ru {
+    forward_auth home-viewer-tinyauth:3000 {
+        uri /api/auth/caddy
+    }
+    reverse_proxy prompt-library-app:8080
+}

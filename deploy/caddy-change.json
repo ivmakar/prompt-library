@@ -1,0 +1,10 @@
+{
+  "applied_at_utc": "20261211-211012",
+  "backup": "/opt/proxy/Caddyfile.bak.prompt-library.20261211-211012",
+  "before_sha256": "aca757fff1ccb5a196bc221f670128da706dc51e82d6b986b3baa3dc22661ce6",
+  "after_sha256": "1291dc7baf04a930810d299ca5a28269f3e4f31af61df763fd4690ec932a992d",
+  "vhost_sha256": "e2c397d2143049c38e2a86302d97073b71b97918cbebeff64e70667c3c279a17",
+  "validation": "passed",
+  "reload": "passed",
+  "change": "Added only the prompts.ivmak.ru vhost from Caddyfile.snippet"
+}

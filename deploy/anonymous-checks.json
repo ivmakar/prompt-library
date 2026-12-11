@@ -1,0 +1,37 @@
+[
+  {
+    "method": "GET",
+    "path": "/",
+    "status": 401,
+    "location": null,
+    "library_leaked": false
+  },
+  {
+    "method": "GET",
+    "path": "/api/library",
+    "status": 401,
+    "location": null,
+    "library_leaked": false
+  },
+  {
+    "method": "POST",
+    "path": "/api/tasks",
+    "status": 401,
+    "location": null,
+    "library_leaked": false
+  },
+  {
+    "method": "PUT",
+    "path": "/api/tasks/999999",
+    "status": 401,
+    "location": null,
+    "library_leaked": false
+  },
+  {
+    "method": "DELETE",
+    "path": "/api/prompts/999999",
+    "status": 401,
+    "location": null,
+    "library_leaked": false
+  }
+]

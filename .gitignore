@@ -1,0 +1,15 @@
+data/
+.DS_Store
+.migration/
+.env
+.env.*
+!.env.example
+node_modules/
+artifacts/
+*.sqlite*
+*.db*
+*.pem
+*.key
+*.token
+__pycache__/
+*.pyc
